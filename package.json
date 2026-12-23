@@ -12,7 +12,7 @@
     "@commitlint/cli": "21.3.0",
     "@commitlint/config-conventional": "21.3.0",
     "@escapace/pnpm-pack": "0.9.3",
-    "prettier": "3.10.1"
+    "prettier": "3.10.3"
   },
   "devEngines": {
     "packageManager": {
